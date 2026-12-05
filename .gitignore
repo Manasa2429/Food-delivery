@@ -1,0 +1,53 @@
+# Environment variables and credentials
+.env
+*.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Kaggle & private keys / certificates
+.kaggle/
+kaggle.json
+*.pem
+*.key
+*.p12
+*.jks
+*.crt
+
+# Datasets, archives & logs
+datasets/
+*.csv
+*.zip
+*.log
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Java / Maven build outputs
+backend/target/
+target/
+*.class
+*.jar
+*.war
+
+# Node / Frontend dependencies & build outputs
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+build/
+.vite/
+
+# Duplicate root media source folders (active assets live under frontend/public/ and backend/src/main/resources/static/)
+/images/
+/vedios/
+
+# OS & IDE files
+.DS_Store
+**/.DS_Store
+*.swp
+.idea/
